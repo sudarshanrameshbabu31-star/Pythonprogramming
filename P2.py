@@ -1,5 +1,4 @@
-print("SUPERHEROES: CHAOS AT SEA!")
-print("Loki secretly controls one hero to destroy a passenger ship.")
+print("SUPERHEROES: CHAOS AT SEA!: Loki secretly controls one hero to destroy a passenger ship.")
 
 print("\n1. Hulk")
 print("2. Wolverine")
