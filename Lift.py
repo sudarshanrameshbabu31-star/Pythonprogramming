@@ -53,28 +53,6 @@ def main():
 
  current_lift = move_lift(current_lift, destination)
  open_door()
-
 if __name__ == "__main__":
  main()
 
- import os
-from pathlib import Path
-
-source_image = "photo.jpg"
-copy_image = "photo_copy.jpg"
-final_image = "renamed_photo.jpg"
-
-# 1. READ bytes from the original image ("rb" = read binary)
-with open(source_image, "rb") as src:
-    image_bytes = src.read()
-
-# 2. WRITE bytes to a new file ("wb" = write binary) -> creates a copy
-with open(copy_image, "wb") as dst:
-    dst.write(image_bytes)
-
-# 3. RENAME the copied file
-os.rename(copy_image, final_image)
-# Or using pathlib:
-# Path(final_image).rename("final_v2.jpg")
-
-print("Done! Copied and renamed to:", final_image)
